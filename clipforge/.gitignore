@@ -1,0 +1,18 @@
+# Environnements et caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+
+# Secrets : jamais dans Git
+.env
+.env.*
+*.key
+
+# Données utilisateur (elles vivent hors du dépôt, mais par sécurité)
+/profil/
+/projects/
+/models/
+/temp/
